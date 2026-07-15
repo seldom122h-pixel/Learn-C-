@@ -1,0 +1,14 @@
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn11\bin\Debug\net10.0\Robot OOP.exe
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn11\bin\Debug\net10.0\Robot OOP.deps.json
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn11\bin\Debug\net10.0\Robot OOP.runtimeconfig.json
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn11\bin\Debug\net10.0\Robot OOP.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn11\bin\Debug\net10.0\Robot OOP.pdb
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn11\obj\Debug\net10.0\Robot OOP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn11\obj\Debug\net10.0\Robot OOP.AssemblyInfoInputs.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn11\obj\Debug\net10.0\Robot OOP.AssemblyInfo.cs
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn11\obj\Debug\net10.0\Robot OOP.csproj.CoreCompileInputs.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn11\obj\Debug\net10.0\Robot OOP.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn11\obj\Debug\net10.0\refint\Robot OOP.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn11\obj\Debug\net10.0\Robot OOP.pdb
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn11\obj\Debug\net10.0\Robot OOP.genruntimeconfig.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn11\obj\Debug\net10.0\ref\Robot OOP.dll

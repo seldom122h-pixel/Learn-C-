@@ -1,0 +1,4 @@
+C:\Users\MAUNT\source\repos\ConsoleApp1\TipsCalculator\obj\Debug\net10.0\Tips.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MAUNT\source\repos\ConsoleApp1\TipsCalculator\obj\Debug\net10.0\Tips.AssemblyInfoInputs.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\TipsCalculator\obj\Debug\net10.0\Tips.AssemblyInfo.cs
+C:\Users\MAUNT\source\repos\ConsoleApp1\TipsCalculator\obj\Debug\net10.0\Tips.csproj.CoreCompileInputs.cache

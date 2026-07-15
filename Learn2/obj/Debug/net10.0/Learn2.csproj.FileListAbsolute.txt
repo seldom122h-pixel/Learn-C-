@@ -1,0 +1,14 @@
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn2\bin\Debug\net10.0\Learn2.exe
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn2\bin\Debug\net10.0\Learn2.deps.json
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn2\bin\Debug\net10.0\Learn2.runtimeconfig.json
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn2\bin\Debug\net10.0\Learn2.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn2\bin\Debug\net10.0\Learn2.pdb
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn2\obj\Debug\net10.0\Learn2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn2\obj\Debug\net10.0\Learn2.AssemblyInfoInputs.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn2\obj\Debug\net10.0\Learn2.AssemblyInfo.cs
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn2\obj\Debug\net10.0\Learn2.csproj.CoreCompileInputs.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn2\obj\Debug\net10.0\Learn2.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn2\obj\Debug\net10.0\refint\Learn2.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn2\obj\Debug\net10.0\Learn2.pdb
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn2\obj\Debug\net10.0\Learn2.genruntimeconfig.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn2\obj\Debug\net10.0\ref\Learn2.dll

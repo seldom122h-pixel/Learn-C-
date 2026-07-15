@@ -1,0 +1,14 @@
+C:\Users\MAUNT\source\repos\ConsoleApp1\THE C#\bin\Debug\net10.0\Калькулятор.exe
+C:\Users\MAUNT\source\repos\ConsoleApp1\THE C#\bin\Debug\net10.0\Калькулятор.deps.json
+C:\Users\MAUNT\source\repos\ConsoleApp1\THE C#\bin\Debug\net10.0\Калькулятор.runtimeconfig.json
+C:\Users\MAUNT\source\repos\ConsoleApp1\THE C#\bin\Debug\net10.0\Калькулятор.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\THE C#\bin\Debug\net10.0\Калькулятор.pdb
+C:\Users\MAUNT\source\repos\ConsoleApp1\THE C#\obj\Debug\net10.0\Калькулятор.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MAUNT\source\repos\ConsoleApp1\THE C#\obj\Debug\net10.0\Калькулятор.AssemblyInfoInputs.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\THE C#\obj\Debug\net10.0\Калькулятор.AssemblyInfo.cs
+C:\Users\MAUNT\source\repos\ConsoleApp1\THE C#\obj\Debug\net10.0\Калькулятор.csproj.CoreCompileInputs.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\THE C#\obj\Debug\net10.0\Калькулятор.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\THE C#\obj\Debug\net10.0\refint\Калькулятор.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\THE C#\obj\Debug\net10.0\Калькулятор.pdb
+C:\Users\MAUNT\source\repos\ConsoleApp1\THE C#\obj\Debug\net10.0\Калькулятор.genruntimeconfig.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\THE C#\obj\Debug\net10.0\ref\Калькулятор.dll

@@ -1,0 +1,14 @@
+C:\Users\MAUNT\source\repos\ConsoleApp1\MemoryGame\bin\Debug\net10.0\MemoryGame.exe
+C:\Users\MAUNT\source\repos\ConsoleApp1\MemoryGame\bin\Debug\net10.0\MemoryGame.deps.json
+C:\Users\MAUNT\source\repos\ConsoleApp1\MemoryGame\bin\Debug\net10.0\MemoryGame.runtimeconfig.json
+C:\Users\MAUNT\source\repos\ConsoleApp1\MemoryGame\bin\Debug\net10.0\MemoryGame.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\MemoryGame\bin\Debug\net10.0\MemoryGame.pdb
+C:\Users\MAUNT\source\repos\ConsoleApp1\MemoryGame\obj\Debug\net10.0\MemoryGame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MAUNT\source\repos\ConsoleApp1\MemoryGame\obj\Debug\net10.0\MemoryGame.AssemblyInfoInputs.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\MemoryGame\obj\Debug\net10.0\MemoryGame.AssemblyInfo.cs
+C:\Users\MAUNT\source\repos\ConsoleApp1\MemoryGame\obj\Debug\net10.0\MemoryGame.csproj.CoreCompileInputs.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\MemoryGame\obj\Debug\net10.0\MemoryGame.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\MemoryGame\obj\Debug\net10.0\refint\MemoryGame.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\MemoryGame\obj\Debug\net10.0\MemoryGame.pdb
+C:\Users\MAUNT\source\repos\ConsoleApp1\MemoryGame\obj\Debug\net10.0\MemoryGame.genruntimeconfig.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\MemoryGame\obj\Debug\net10.0\ref\MemoryGame.dll

@@ -1,0 +1,14 @@
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn9\bin\Debug\net10.0\Learn9.exe
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn9\bin\Debug\net10.0\Learn9.deps.json
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn9\bin\Debug\net10.0\Learn9.runtimeconfig.json
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn9\bin\Debug\net10.0\Learn9.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn9\bin\Debug\net10.0\Learn9.pdb
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn9\obj\Debug\net10.0\Learn9.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn9\obj\Debug\net10.0\Learn9.AssemblyInfoInputs.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn9\obj\Debug\net10.0\Learn9.AssemblyInfo.cs
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn9\obj\Debug\net10.0\Learn9.csproj.CoreCompileInputs.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn9\obj\Debug\net10.0\Learn9.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn9\obj\Debug\net10.0\refint\Learn9.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn9\obj\Debug\net10.0\Learn9.pdb
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn9\obj\Debug\net10.0\Learn9.genruntimeconfig.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn9\obj\Debug\net10.0\ref\Learn9.dll

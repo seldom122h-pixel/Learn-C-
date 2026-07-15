@@ -1,0 +1,14 @@
+C:\Users\MAUNT\source\repos\ConsoleApp1\cmd\bin\Debug\net10.0\cmd.exe
+C:\Users\MAUNT\source\repos\ConsoleApp1\cmd\bin\Debug\net10.0\cmd.deps.json
+C:\Users\MAUNT\source\repos\ConsoleApp1\cmd\bin\Debug\net10.0\cmd.runtimeconfig.json
+C:\Users\MAUNT\source\repos\ConsoleApp1\cmd\bin\Debug\net10.0\cmd.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\cmd\bin\Debug\net10.0\cmd.pdb
+C:\Users\MAUNT\source\repos\ConsoleApp1\cmd\obj\Debug\net10.0\cmd.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MAUNT\source\repos\ConsoleApp1\cmd\obj\Debug\net10.0\cmd.AssemblyInfoInputs.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\cmd\obj\Debug\net10.0\cmd.AssemblyInfo.cs
+C:\Users\MAUNT\source\repos\ConsoleApp1\cmd\obj\Debug\net10.0\cmd.csproj.CoreCompileInputs.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\cmd\obj\Debug\net10.0\cmd.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\cmd\obj\Debug\net10.0\refint\cmd.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\cmd\obj\Debug\net10.0\cmd.pdb
+C:\Users\MAUNT\source\repos\ConsoleApp1\cmd\obj\Debug\net10.0\cmd.genruntimeconfig.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\cmd\obj\Debug\net10.0\ref\cmd.dll

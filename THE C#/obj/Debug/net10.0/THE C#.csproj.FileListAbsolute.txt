@@ -1,0 +1,14 @@
+C:\Users\MAUNT\source\repos\ConsoleApp1\THE C#\bin\Debug\net10.0\THE C#.exe
+C:\Users\MAUNT\source\repos\ConsoleApp1\THE C#\bin\Debug\net10.0\THE C#.deps.json
+C:\Users\MAUNT\source\repos\ConsoleApp1\THE C#\bin\Debug\net10.0\THE C#.runtimeconfig.json
+C:\Users\MAUNT\source\repos\ConsoleApp1\THE C#\bin\Debug\net10.0\THE C#.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\THE C#\bin\Debug\net10.0\THE C#.pdb
+C:\Users\MAUNT\source\repos\ConsoleApp1\THE C#\obj\Debug\net10.0\THE C#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MAUNT\source\repos\ConsoleApp1\THE C#\obj\Debug\net10.0\THE C#.AssemblyInfoInputs.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\THE C#\obj\Debug\net10.0\THE C#.AssemblyInfo.cs
+C:\Users\MAUNT\source\repos\ConsoleApp1\THE C#\obj\Debug\net10.0\THE C#.csproj.CoreCompileInputs.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\THE C#\obj\Debug\net10.0\THE C#.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\THE C#\obj\Debug\net10.0\refint\THE C#.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\THE C#\obj\Debug\net10.0\THE C#.pdb
+C:\Users\MAUNT\source\repos\ConsoleApp1\THE C#\obj\Debug\net10.0\THE C#.genruntimeconfig.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\THE C#\obj\Debug\net10.0\ref\THE C#.dll

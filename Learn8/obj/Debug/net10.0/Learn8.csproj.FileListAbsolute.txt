@@ -1,0 +1,14 @@
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn8\obj\Debug\net10.0\Learn8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn8\obj\Debug\net10.0\Learn8.AssemblyInfoInputs.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn8\obj\Debug\net10.0\Learn8.AssemblyInfo.cs
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn8\obj\Debug\net10.0\Learn8.csproj.CoreCompileInputs.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn8\bin\Debug\net10.0\Learn8.exe
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn8\bin\Debug\net10.0\Learn8.deps.json
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn8\bin\Debug\net10.0\Learn8.runtimeconfig.json
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn8\bin\Debug\net10.0\Learn8.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn8\bin\Debug\net10.0\Learn8.pdb
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn8\obj\Debug\net10.0\Learn8.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn8\obj\Debug\net10.0\refint\Learn8.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn8\obj\Debug\net10.0\Learn8.pdb
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn8\obj\Debug\net10.0\Learn8.genruntimeconfig.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn8\obj\Debug\net10.0\ref\Learn8.dll

@@ -1,0 +1,14 @@
+C:\Users\MAUNT\source\repos\ConsoleApp1\OpenURL\bin\Debug\net10.0\OpenURL.exe
+C:\Users\MAUNT\source\repos\ConsoleApp1\OpenURL\bin\Debug\net10.0\OpenURL.deps.json
+C:\Users\MAUNT\source\repos\ConsoleApp1\OpenURL\bin\Debug\net10.0\OpenURL.runtimeconfig.json
+C:\Users\MAUNT\source\repos\ConsoleApp1\OpenURL\bin\Debug\net10.0\OpenURL.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\OpenURL\bin\Debug\net10.0\OpenURL.pdb
+C:\Users\MAUNT\source\repos\ConsoleApp1\OpenURL\obj\Debug\net10.0\OpenURL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MAUNT\source\repos\ConsoleApp1\OpenURL\obj\Debug\net10.0\OpenURL.AssemblyInfoInputs.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\OpenURL\obj\Debug\net10.0\OpenURL.AssemblyInfo.cs
+C:\Users\MAUNT\source\repos\ConsoleApp1\OpenURL\obj\Debug\net10.0\OpenURL.csproj.CoreCompileInputs.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\OpenURL\obj\Debug\net10.0\OpenURL.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\OpenURL\obj\Debug\net10.0\refint\OpenURL.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\OpenURL\obj\Debug\net10.0\OpenURL.pdb
+C:\Users\MAUNT\source\repos\ConsoleApp1\OpenURL\obj\Debug\net10.0\OpenURL.genruntimeconfig.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\OpenURL\obj\Debug\net10.0\ref\OpenURL.dll

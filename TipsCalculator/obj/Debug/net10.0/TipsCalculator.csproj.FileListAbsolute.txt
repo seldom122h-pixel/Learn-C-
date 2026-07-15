@@ -1,0 +1,14 @@
+C:\Users\MAUNT\source\repos\ConsoleApp1\TipsCalculator\obj\Debug\net10.0\TipsCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MAUNT\source\repos\ConsoleApp1\TipsCalculator\obj\Debug\net10.0\TipsCalculator.AssemblyInfoInputs.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\TipsCalculator\obj\Debug\net10.0\TipsCalculator.AssemblyInfo.cs
+C:\Users\MAUNT\source\repos\ConsoleApp1\TipsCalculator\obj\Debug\net10.0\TipsCalculator.csproj.CoreCompileInputs.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\TipsCalculator\bin\Debug\net10.0\TipsCalculator.exe
+C:\Users\MAUNT\source\repos\ConsoleApp1\TipsCalculator\bin\Debug\net10.0\TipsCalculator.deps.json
+C:\Users\MAUNT\source\repos\ConsoleApp1\TipsCalculator\bin\Debug\net10.0\TipsCalculator.runtimeconfig.json
+C:\Users\MAUNT\source\repos\ConsoleApp1\TipsCalculator\bin\Debug\net10.0\TipsCalculator.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\TipsCalculator\bin\Debug\net10.0\TipsCalculator.pdb
+C:\Users\MAUNT\source\repos\ConsoleApp1\TipsCalculator\obj\Debug\net10.0\TipsCalculator.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\TipsCalculator\obj\Debug\net10.0\refint\TipsCalculator.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\TipsCalculator\obj\Debug\net10.0\TipsCalculator.pdb
+C:\Users\MAUNT\source\repos\ConsoleApp1\TipsCalculator\obj\Debug\net10.0\TipsCalculator.genruntimeconfig.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\TipsCalculator\obj\Debug\net10.0\ref\TipsCalculator.dll

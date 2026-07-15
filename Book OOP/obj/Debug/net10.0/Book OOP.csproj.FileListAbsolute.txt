@@ -1,0 +1,14 @@
+C:\Users\MAUNT\source\repos\ConsoleApp1\Book OOP\bin\Debug\net10.0\Book OOP.exe
+C:\Users\MAUNT\source\repos\ConsoleApp1\Book OOP\bin\Debug\net10.0\Book OOP.deps.json
+C:\Users\MAUNT\source\repos\ConsoleApp1\Book OOP\bin\Debug\net10.0\Book OOP.runtimeconfig.json
+C:\Users\MAUNT\source\repos\ConsoleApp1\Book OOP\bin\Debug\net10.0\Book OOP.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\Book OOP\bin\Debug\net10.0\Book OOP.pdb
+C:\Users\MAUNT\source\repos\ConsoleApp1\Book OOP\obj\Debug\net10.0\Book OOP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MAUNT\source\repos\ConsoleApp1\Book OOP\obj\Debug\net10.0\Book OOP.AssemblyInfoInputs.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\Book OOP\obj\Debug\net10.0\Book OOP.AssemblyInfo.cs
+C:\Users\MAUNT\source\repos\ConsoleApp1\Book OOP\obj\Debug\net10.0\Book OOP.csproj.CoreCompileInputs.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\Book OOP\obj\Debug\net10.0\Book OOP.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\Book OOP\obj\Debug\net10.0\refint\Book OOP.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\Book OOP\obj\Debug\net10.0\Book OOP.pdb
+C:\Users\MAUNT\source\repos\ConsoleApp1\Book OOP\obj\Debug\net10.0\Book OOP.genruntimeconfig.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\Book OOP\obj\Debug\net10.0\ref\Book OOP.dll

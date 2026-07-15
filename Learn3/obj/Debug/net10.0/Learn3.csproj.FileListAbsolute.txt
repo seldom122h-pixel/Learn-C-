@@ -1,0 +1,14 @@
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn3\bin\Debug\net10.0\Learn3.exe
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn3\bin\Debug\net10.0\Learn3.deps.json
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn3\bin\Debug\net10.0\Learn3.runtimeconfig.json
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn3\bin\Debug\net10.0\Learn3.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn3\bin\Debug\net10.0\Learn3.pdb
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn3\obj\Debug\net10.0\Learn3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn3\obj\Debug\net10.0\Learn3.AssemblyInfoInputs.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn3\obj\Debug\net10.0\Learn3.AssemblyInfo.cs
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn3\obj\Debug\net10.0\Learn3.csproj.CoreCompileInputs.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn3\obj\Debug\net10.0\Learn3.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn3\obj\Debug\net10.0\refint\Learn3.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn3\obj\Debug\net10.0\Learn3.pdb
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn3\obj\Debug\net10.0\Learn3.genruntimeconfig.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn3\obj\Debug\net10.0\ref\Learn3.dll

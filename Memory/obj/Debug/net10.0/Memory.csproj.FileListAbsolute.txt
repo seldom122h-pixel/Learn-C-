@@ -1,0 +1,14 @@
+C:\Users\MAUNT\source\repos\ConsoleApp1\Memory\bin\Debug\net10.0\Memory.exe
+C:\Users\MAUNT\source\repos\ConsoleApp1\Memory\bin\Debug\net10.0\Memory.deps.json
+C:\Users\MAUNT\source\repos\ConsoleApp1\Memory\bin\Debug\net10.0\Memory.runtimeconfig.json
+C:\Users\MAUNT\source\repos\ConsoleApp1\Memory\bin\Debug\net10.0\Memory.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\Memory\bin\Debug\net10.0\Memory.pdb
+C:\Users\MAUNT\source\repos\ConsoleApp1\Memory\obj\Debug\net10.0\Memory.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MAUNT\source\repos\ConsoleApp1\Memory\obj\Debug\net10.0\Memory.AssemblyInfoInputs.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\Memory\obj\Debug\net10.0\Memory.AssemblyInfo.cs
+C:\Users\MAUNT\source\repos\ConsoleApp1\Memory\obj\Debug\net10.0\Memory.csproj.CoreCompileInputs.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\Memory\obj\Debug\net10.0\Memory.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\Memory\obj\Debug\net10.0\refint\Memory.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\Memory\obj\Debug\net10.0\Memory.pdb
+C:\Users\MAUNT\source\repos\ConsoleApp1\Memory\obj\Debug\net10.0\Memory.genruntimeconfig.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\Memory\obj\Debug\net10.0\ref\Memory.dll

@@ -1,0 +1,14 @@
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn7\bin\Debug\net10.0\Learn7.exe
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn7\bin\Debug\net10.0\Learn7.deps.json
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn7\bin\Debug\net10.0\Learn7.runtimeconfig.json
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn7\bin\Debug\net10.0\Learn7.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn7\bin\Debug\net10.0\Learn7.pdb
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn7\obj\Debug\net10.0\Learn7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn7\obj\Debug\net10.0\Learn7.AssemblyInfoInputs.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn7\obj\Debug\net10.0\Learn7.AssemblyInfo.cs
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn7\obj\Debug\net10.0\Learn7.csproj.CoreCompileInputs.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn7\obj\Debug\net10.0\Learn7.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn7\obj\Debug\net10.0\refint\Learn7.dll
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn7\obj\Debug\net10.0\Learn7.pdb
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn7\obj\Debug\net10.0\Learn7.genruntimeconfig.cache
+C:\Users\MAUNT\source\repos\ConsoleApp1\Learn7\obj\Debug\net10.0\ref\Learn7.dll
